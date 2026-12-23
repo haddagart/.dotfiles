@@ -9,4 +9,4 @@
 - `omlx stop` free memory (do this before training)
 - `omlx restart` pick up new models or settings
 - `opencode` free cloud models
-- `open http://localhost:8000/admin/chat` plain local chat
+- `open http://localhost:11500/admin/chat` plain local chat

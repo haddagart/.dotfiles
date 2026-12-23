@@ -13,7 +13,7 @@
   "providers": {
     "omlx": {
       "api_key": "$(cat ~/.config/crush/omlx.key)",
-      "base_url": "http://127.0.0.1:8000/v1",
+      "base_url": "http://127.0.0.1:11500/v1",
       "models": [
         {
           "capabilities": {
