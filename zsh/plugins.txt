@@ -6,3 +6,4 @@ zsh-users/zsh-autosuggestions
 zsh-users/zsh-syntax-highlighting
 MichaelAquilina/zsh-you-should-use
 conda-incubator/conda-zsh-completion
+zap-zsh/web-search

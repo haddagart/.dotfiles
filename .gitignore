@@ -34,3 +34,5 @@ keychain/.ssh-keys
 
 # Logs
 logs.json
+# API keys
+*.key

@@ -8,7 +8,7 @@ zsh/.zshrc = ~/.zshrc
 
 # Vim / Neovim configuration
 vim/.vimrc = ~/.vimrc
-# config/nvim = ~/.config/nvim
+nvim = ~/.config/nvim
 
 # Starship prompt configuration
 starship/starship.toml = ~/.config/starship.toml
@@ -18,3 +18,6 @@ tmux/.tmux.conf = ~/.tmux.conf
 
 # Wezterm configuration
 terminals/wezterm/.wezterm.lua = ~/.wezterm.lua
+
+# Crush (Charm) configuration
+charm/crush/crush.json = ~/.config/crush/crush.json
