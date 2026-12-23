@@ -6,6 +6,8 @@
 - `git diff` see changes (n / N next, previous)
 
 ## More
+- `serie` visual commit graph (try in WezTerm, q quits)
+- `gh pr list` see open pull requests
 - `git add -p` stage piece by piece
 - `git commit -m "message"` save staged changes
 - `git pull` get remote changes
