@@ -1,0 +1,31 @@
+{
+  "theme": "catppuccin-mocha",
+  "background": "#1e1e2e",
+  "window": true,
+  "padding": [
+    20,
+    30,
+    20,
+    20
+  ],
+  "margin": [
+    0
+  ],
+  "show_line_numbers": true,
+  "border": {
+    "radius": 8,
+    "width": 1,
+    "color": "#313244"
+  },
+  "shadow": {
+    "blur": 0,
+    "x": 0,
+    "y": 0
+  },
+  "font": {
+    "family": "JetBrains Mono",
+    "size": 14,
+    "ligatures": true
+  },
+  "line_height": 1.3
+}

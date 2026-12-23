@@ -1,0 +1,32 @@
+{
+  "$schema": "https://charm.land/crush.json",
+  "models": {
+    "large": {
+      "model": "gemma-4-12B-heretic-4bit",
+      "provider": "omlx"
+    },
+    "small": {
+      "model": "gemma-4-12B-heretic-4bit",
+      "provider": "omlx"
+    }
+  },
+  "providers": {
+    "omlx": {
+      "api_key": "$(cat ~/.config/crush/omlx.key)",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "models": [
+        {
+          "capabilities": {
+            "vision": true
+          },
+          "context_window": 32768,
+          "default_max_tokens": 8192,
+          "id": "gemma-4-12B-heretic-4bit",
+          "name": "Gemma 4 12B heretic"
+        }
+      ],
+      "name": "oMLX (local)",
+      "type": "openai-compat"
+    }
+  }
+}
