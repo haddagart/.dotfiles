@@ -374,29 +374,30 @@ Install plugins after first launch: `prefix + I`
 
 ### Neovim
 
-**Config:** `nvim/` (based on [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim))
+**Config:** `nvim/` — custom `haddagart` structure
 
 - **Leader:** `Space`
-- **Color scheme:** Tokyo Night
-- **Plugin manager:** lazy.nvim (auto-installs on first run)
+- **Color scheme:** Catppuccin (Latte in light mode, Mocha in dark) — switches automatically with macOS appearance
+- **Plugin manager:** [lazy.nvim](https://github.com/folke/lazy.nvim) — self-bootstrapping, no manual install needed on a new machine
 
-**Included plugins**
+**Structure**
 
-| Plugin | Purpose |
-|---|---|
-| `telescope.nvim` | Fuzzy finder |
-| `nvim-lspconfig` + Mason | LSP with auto-install |
-| `nvim-cmp` | Autocompletion |
-| `nvim-treesitter` | Syntax highlighting |
-| `lualine.nvim` | Status line |
-| `gitsigns.nvim` | Git gutter signs |
-| `which-key.nvim` | Keybinding hints |
-| `neo-tree.nvim` | File tree (`\` to toggle) |
-| `nvim-dap` | Debugger (Go pre-configured) |
-| `nvim-autopairs` | Auto-close brackets and quotes |
-| `nvim-lint` | Linting (`markdownlint` for Markdown) |
+```
+nvim/
+├── init.lua
+└── lua/haddagart/
+    ├── lazy.lua              # lazy.nvim bootstrap + loader
+    ├── core/
+    │   ├── options.lua       # editor settings
+    │   ├── keymaps.lua       # custom keybindings
+    │   └── colorscheme.lua   # system appearance detection
+    └── plugins/
+        └── colorscheme.lua   # catppuccin spec (add new plugins here)
+```
 
-Custom plugins go in `nvim/lua/custom/plugins/init.lua`.
+Add new plugins by creating a file in `nvim/lua/haddagart/plugins/`, then run `:Lazy sync`.
+
+See [NEOVIM_GUIDE.md](/docs/NEOVIM_GUIDE.md) for a full keybinding reference and learning guide.
 
 ---
 
