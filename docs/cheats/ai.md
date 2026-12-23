@@ -6,6 +6,7 @@
 - `omlx start` start the local model server
 
 ## More
+- `qq "question"` quick answer, nicely formatted (Gemini)
 - `omlx stop` free memory (do this before training)
 - `omlx restart` pick up new models or settings
 - `opencode` free cloud models
